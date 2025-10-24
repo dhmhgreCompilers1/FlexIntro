@@ -1,0 +1,26 @@
+*NUMBERS*
+
+235
+25df
+
+2 3
+
+df25
+
+345
+
+
+*VARIABLES*
+
+1asdf
+
+asdf1
+
+1
+
+12a
+
+a12
+*LETTERS*
+
+d f g fg 12a
